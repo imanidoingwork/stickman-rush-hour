@@ -20,4 +20,25 @@
 <body>
   <!-- Application features will be added here -->
 </body>
-</html>
+</html><!-- Main game scene with Japanese high school & cherry blossom backdrop -->
+<main id="gameScene">
+  <!-- Background Japanese high school building & cherry blossom trees -->
+  <div id="schoolBackdrop" aria-hidden="true">
+    <div class="sakura-tree left-tree"></div>
+    <div class="sakura-tree right-tree"></div>
+    <div class="school-building">
+      <div class="school-roof"></div>
+      <div class="school-clock">12:00</div>
+      <div class="school-windows"></div>
+    </div>
+    <!-- Container where JavaScript will spawn falling cherry blossom petals -->
+    <div id="petalContainer"></div>
+  </div>
+
+  <!-- Title & Welcome Overlay -->
+  <section id="titleScreen">
+    <h1>Stickman Rush Hour</h1>
+    <p class="tagline">Everyone belongs on the court — rally together &amp; make new friends!</p>
+    <button id="startBtn" type="button">Join the Game</button>
+  </section>
+</main>

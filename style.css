@@ -1,0 +1,164 @@
+/* Resets default spacing and sets full-screen layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Main scene with soft spring sky gradient */
+#gameScene {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom, #87ceeb 0%, #ffe6f0 70%, #98d88e 70%, #6ab04c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Japanese High School building in the background */
+.school-building {
+  position: absolute;
+  bottom: 30%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  height: 150px;
+  background: #fff8e7;
+  border: 3px solid #222;
+  border-radius: 6px 6px 0 0;
+  text-align: center;
+}
+
+.school-roof {
+  position: absolute;
+  top: -22px;
+  left: -14px;
+  width: 362px;
+  height: 22px;
+  background: #3d4c53;
+  border: 3px solid #222;
+  border-radius: 8px 8px 0 0;
+}
+
+.school-clock {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 10px;
+  background: #ffffff;
+  border: 3px solid #222;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.school-windows {
+  margin: 14px auto 0;
+  width: 85%;
+  height: 70px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #a8e6ff 0 40px,
+    transparent 40px 55px
+  );
+  border-top: 3px solid #222;
+  border-bottom: 3px solid #222;
+}
+
+/* Cherry blossom trees on left and right */
+.sakura-tree {
+  position: absolute;
+  bottom: 28%;
+  width: 170px;
+  height: 170px;
+  background: radial-gradient(circle, #ffb7d5 40%, #ff85b3 100%);
+  border: 3px solid #222;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.sakura-tree::after {
+  content: "";
+  position: absolute;
+  bottom: -65px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 22px;
+  height: 70px;
+  background: #6d4c41;
+  border: 3px solid #222;
+}
+
+.left-tree {
+  left: 8%;
+}
+
+.right-tree {
+  right: 8%;
+}
+
+/* Falling cherry blossom petals */
+.petal {
+  position: absolute;
+  top: -20px;
+  width: 12px;
+  height: 12px;
+  background: #ffb7d5;
+  border-radius: 12px 0 12px 0;
+  opacity: 0.85;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(105vh) rotate(360deg);
+  }
+}
+
+/* Title & Welcome card */
+#titleScreen {
+  position: relative;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.92);
+  border: 4px solid #222;
+  border-radius: 20px;
+  padding: 28px 36px;
+  text-align: center;
+  box-shadow: 0 8px 0 #222;
+  max-width: 440px;
+}
+
+#titleScreen h1 {
+  font-size: 2.2rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+#startBtn {
+  background: #ff8c1a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: bold;
+  padding: 12px 26px;
+  border: 3px solid #222;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 #222;
+}
+
+#startBtn:hover {
+  background: #ffa347;
+}
